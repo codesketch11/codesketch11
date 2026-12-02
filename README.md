@@ -92,9 +92,9 @@ A finance dashboard featuring analytics and transaction management.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=codesketch11&show_icons=true&theme=tokyonight&hide_border=true)
+<img width="48%" src="https://github-stats-extended.vercel.app/api?username=codesketch11&show_icons=true&theme=tokyonight&hide_border=true" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=codesketch11&layout=compact&theme=tokyonight&hide_border=true)
+<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=codesketch11&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
