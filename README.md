@@ -88,15 +88,15 @@ A finance dashboard featuring analytics and transaction management.
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=codesketch11&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
 
-<img width="48%" src="https://github-stats-extended.vercel.app/api?username=codesketch11&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=codesketch11&layout=compact&theme=tokyonight&hide_border=true" />
-
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=codesketch11&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </div>
+
 
 ---
 
